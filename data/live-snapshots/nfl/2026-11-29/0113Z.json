@@ -1,0 +1,152 @@
+{
+ "sport": "nfl",
+ "date": "2026-11-29",
+ "capturedAt": "2026-11-30T01:13:33.753Z",
+ "games": [
+  {
+   "gameId": "401873086",
+   "gameTimeUtc": "2026-11-30T01:20Z",
+   "home": "Cleveland Browns",
+   "away": "Las Vegas Raiders",
+   "injuries": {
+    "home": {
+     "burden": 0.9994,
+     "qbOut": true,
+     "notable": [
+      {
+       "playerName": "Denzel Boston",
+       "position": "WR",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Parker Brailsford",
+       "position": "C",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Dillon Gabriel",
+       "position": "QB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Taylen Green",
+       "position": "QB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Derek Barnett",
+       "position": "DE",
+       "status": "out",
+       "detail": "Out"
+      }
+     ]
+    },
+    "away": {
+     "burden": 0.9966,
+     "qbOut": true,
+     "notable": [
+      {
+       "playerName": "Brock Bowers",
+       "position": "TE",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Dont'e Thornton Jr.",
+       "position": "WR",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Adam Butler",
+       "position": "DT",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Tonka Hemingway",
+       "position": "DT",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Dalton Johnson",
+       "position": "S",
+       "status": "out",
+       "detail": "Out"
+      }
+     ]
+    }
+   },
+   "qb": {
+    "home": {
+     "starterName": "Deshaun Watson",
+     "value": 0.492
+    },
+    "away": {
+     "starterName": "Fernando Mendoza",
+     "value": -0.21
+    }
+   },
+   "weather": null,
+   "form": {
+    "home": {
+     "lastTenWins": 6,
+     "lastTenGames": 10,
+     "streak": 1,
+     "restDays": 13
+    },
+    "away": {
+     "lastTenWins": 3,
+     "lastTenGames": 10,
+     "streak": -3,
+     "restDays": 6
+    }
+   },
+   "pythag": {
+    "home": 0.40792986646956175,
+    "away": 0.3988022816008583
+   },
+   "terms": [
+    {
+     "kind": "form",
+     "homeLogit": 0.1605
+    },
+    {
+     "kind": "pythag",
+     "homeLogit": 0.006279
+    },
+    {
+     "kind": "qb-value",
+     "homeLogit": 0.0351
+    }
+   ],
+   "baseProbability": 0.5973,
+   "brainProbability": 0.6303,
+   "tier": "A",
+   "learn": {
+    "baseLogit": 0.5718,
+    "inputs": {
+     "formWinRate": 0.3,
+     "restDay": 3,
+     "pythag": 0.0091,
+     "bye": 1,
+     "qbValue": 0.702
+    }
+   },
+   "market": {
+    "homeWinProbability": 0.7023,
+    "awayWinProbability": 0.2977,
+    "homeAmericanOdds": -271,
+    "awayAmericanOdds": 223,
+    "source": "DraftKings via ESPN",
+    "dkEventId": "34118109"
+   },
+   "anchoredProbability": 0.6851
+  }
+ ]
+}
