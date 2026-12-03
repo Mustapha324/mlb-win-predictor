@@ -1,0 +1,150 @@
+{
+ "sport": "nfl",
+ "date": "2026-12-03",
+ "capturedAt": "2026-12-03T17:00:24.991Z",
+ "games": [
+  {
+   "gameId": "401873096",
+   "gameTimeUtc": "2026-12-04T01:15Z",
+   "home": "Los Angeles Rams",
+   "away": "Kansas City Chiefs",
+   "injuries": {
+    "home": {
+     "burden": 0.9969,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Alaric Jackson",
+       "position": "OT",
+       "status": "il_long",
+       "detail": "News"
+      },
+      {
+       "playerName": "Coleman Shelton",
+       "position": "C",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Davante Adams",
+       "position": "WR",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Davis Allen",
+       "position": "TE",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Matthew Caldwell",
+       "position": "QB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    },
+    "away": {
+     "burden": 0.9964,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Jaylon Moore",
+       "position": "OT",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Trey Smith",
+       "position": "G",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Omarr Norman-Lott",
+       "position": "DT",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Jeff Caldwell",
+       "position": "WR",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Ethan Downs",
+       "position": "LB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    }
+   },
+   "qb": {
+    "home": {
+     "starterName": "Matthew Stafford",
+     "value": 0.43
+    },
+    "away": {
+     "starterName": "Patrick Mahomes",
+     "value": 1.542
+    }
+   },
+   "weather": null,
+   "form": {
+    "home": {
+     "lastTenWins": 7,
+     "lastTenGames": 10,
+     "streak": 5,
+     "restDays": 6
+    },
+    "away": {
+     "lastTenWins": 7,
+     "lastTenGames": 10,
+     "streak": -1,
+     "restDays": 5
+    }
+   },
+   "pythag": {
+    "home": 0.6783286326670239,
+    "away": 0.7519153062615798
+   },
+   "terms": [
+    {
+     "kind": "form",
+     "homeLogit": 0.045
+    },
+    {
+     "kind": "pythag",
+     "homeLogit": -0.050783999999999996
+    },
+    {
+     "kind": "qb-value",
+     "homeLogit": -0.05560000000000001
+    }
+   ],
+   "baseProbability": 0.5725,
+   "brainProbability": 0.5621,
+   "tier": "C",
+   "learn": {
+    "baseLogit": 0.4235,
+    "inputs": {
+     "restDay": 1,
+     "pythag": -0.0736,
+     "qbValue": -1.112
+    }
+   },
+   "market": {
+    "homeWinProbability": 0.4846,
+    "awayWinProbability": 0.5154,
+    "homeAmericanOdds": -102,
+    "awayAmericanOdds": -116,
+    "source": "Draft Kings via ESPN",
+    "dkEventId": "34118094"
+   },
+   "anchoredProbability": 0.5041
+  }
+ ]
+}
