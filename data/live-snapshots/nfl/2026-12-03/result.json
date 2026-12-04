@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-03",
+ "graded": [
+  {
+   "challengerProbability": 0.5562,
+   "challengerCorrect": false,
+   "gameId": "401873096",
+   "matchup": "Kansas City Chiefs @ Los Angeles Rams",
+   "capturedAt": "2026-12-03T17:00:24.991Z",
+   "baseProbability": 0.5725,
+   "brainProbability": 0.5621,
+   "homeWon": false,
+   "score": "17-10",
+   "baseCorrect": false,
+   "brainCorrect": false,
+   "marketProbability": 0.4846,
+   "marketCorrect": true,
+   "anchoredProbability": 0.5041,
+   "anchoredCorrect": false
+  }
+ ]
+}
