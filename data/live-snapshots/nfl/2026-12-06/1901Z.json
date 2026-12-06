@@ -1,0 +1,741 @@
+{
+ "sport": "nfl",
+ "date": "2026-12-06",
+ "capturedAt": "2026-12-06T19:01:39.620Z",
+ "games": [
+  {
+   "gameId": "401873103",
+   "gameTimeUtc": "2026-12-06T21:05Z",
+   "home": "Denver Broncos",
+   "away": "Miami Dolphins",
+   "injuries": {
+    "home": {
+     "burden": 0.9866,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Levelle Bailey",
+       "position": "LB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Frank Crum",
+       "position": "OT",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Michael Deiter",
+       "position": "C",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Jonah Elliss",
+       "position": "LB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Nick Gargiulo",
+       "position": "G",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    },
+    "away": {
+     "burden": 0.9896,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Austin Jackson",
+       "position": "OT",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Jared Wayne",
+       "position": "WR",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Bradley Pinion",
+       "position": "P",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "De'Von Achane",
+       "position": "RB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Zeek Biggers",
+       "position": "DT",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    }
+   },
+   "qb": {
+    "home": {
+     "starterName": "Bo Nix",
+     "value": -0.707
+    },
+    "away": {
+     "starterName": "Kyle McCord",
+     "value": -1.623
+    }
+   },
+   "weather": {
+    "tempF": 34.4,
+    "windMph": 0.7,
+    "gustMph": 9.6,
+    "precipProbability": 0.01,
+    "snowfall": false
+   },
+   "form": {
+    "home": {
+     "lastTenWins": 8,
+     "lastTenGames": 10,
+     "streak": -1,
+     "restDays": 8
+    },
+    "away": {
+     "lastTenWins": 1,
+     "lastTenGames": 10,
+     "streak": -5,
+     "restDays": 6
+    }
+   },
+   "pythag": {
+    "home": 0.5099152494442882,
+    "away": 0.24294732212791295
+   },
+   "terms": [
+    {
+     "kind": "form",
+     "homeLogit": 0.14950000000000002
+    },
+    {
+     "kind": "pythag",
+     "homeLogit": 0.18423
+    },
+    {
+     "kind": "qb-value",
+     "homeLogit": 0.04580000000000001
+    }
+   ],
+   "baseProbability": 0.7667,
+   "brainProbability": 0.8071,
+   "tier": "A",
+   "learn": {
+    "baseLogit": 1.7253,
+    "inputs": {
+     "formWinRate": 0.7000000000000001,
+     "restDay": 2,
+     "pythag": 0.267,
+     "qbValue": 0.916
+    }
+   },
+   "market": {
+    "homeWinProbability": 0.9157,
+    "awayWinProbability": 0.0843,
+    "homeAmericanOdds": -2000,
+    "awayAmericanOdds": 1040,
+    "source": "DraftKings via ESPN",
+    "dkEventId": "34118275"
+   },
+   "anchoredProbability": 0.8954
+  },
+  {
+   "gameId": "401873104",
+   "gameTimeUtc": "2026-12-06T21:05Z",
+   "home": "Arizona Cardinals",
+   "away": "Philadelphia Eagles",
+   "injuries": {
+    "home": {
+     "burden": 0.9991,
+     "qbOut": true,
+     "notable": [
+      {
+       "playerName": "Carson Beck",
+       "position": "QB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Bam Knight",
+       "position": "RB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Cody Simon",
+       "position": "LB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Isaiah Adams",
+       "position": "G",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Trey Benson",
+       "position": "RB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    },
+    "away": {
+     "burden": 0.9967,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Dallas Goedert",
+       "position": "TE",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Marcus Epps",
+       "position": "S",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Jonathan Jones",
+       "position": "CB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Zack Baun",
+       "position": "LB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Tank Bigsby",
+       "position": "RB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    }
+   },
+   "qb": {
+    "home": {
+     "starterName": "Josh Johnson",
+     "value": -2.308
+    },
+    "away": {
+     "starterName": "Joe Milton III",
+     "value": 1.126
+    }
+   },
+   "weather": null,
+   "form": {
+    "home": {
+     "lastTenWins": 2,
+     "lastTenGames": 10,
+     "streak": -4,
+     "restDays": 6
+    },
+    "away": {
+     "lastTenWins": 3,
+     "lastTenGames": 10,
+     "streak": 2,
+     "restDays": 9
+    }
+   },
+   "pythag": {
+    "home": 0.2255980239402571,
+    "away": 0.335217358083983
+   },
+   "terms": [
+    {
+     "kind": "qb",
+     "homeLogit": -0.35
+    },
+    {
+     "kind": "form",
+     "homeLogit": -0.14350000000000002
+    },
+    {
+     "kind": "pythag",
+     "homeLogit": -0.075624
+    },
+    {
+     "kind": "qb-value",
+     "homeLogit": -0.17170000000000002
+    }
+   ],
+   "baseProbability": 0.446,
+   "brainProbability": 0.3874,
+   "tier": "B",
+   "learn": {
+    "baseLogit": -0.3147,
+    "inputs": {
+     "qbOut": -1,
+     "formWinRate": -0.09999999999999998,
+     "restDay": -3,
+     "pythag": -0.1096,
+     "qbValue": -3.434
+    }
+   },
+   "market": {
+    "homeWinProbability": 0.352,
+    "awayWinProbability": 0.648,
+    "homeAmericanOdds": 173,
+    "awayAmericanOdds": -207,
+    "source": "DraftKings via ESPN",
+    "dkEventId": "34118116"
+   },
+   "anchoredProbability": 0.3607
+  },
+  {
+   "gameId": "401873106",
+   "gameTimeUtc": "2026-12-06T21:25Z",
+   "home": "Minnesota Vikings",
+   "away": "Carolina Panthers",
+   "injuries": {
+    "home": {
+     "burden": 0.9955,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Blake Cashman",
+       "position": "LB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Isaiah Rodgers",
+       "position": "CB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Jamal Adams",
+       "position": "LB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Jordan Addison",
+       "position": "WR",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Tyler Batty",
+       "position": "LB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    },
+    "away": {
+     "burden": 0.9921,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Chris Brazzell II",
+       "position": "WR",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Brady Christensen",
+       "position": "G",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Ikem Ekwonu",
+       "position": "OT",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Akayleb Evans",
+       "position": "CB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Jaycee Horn",
+       "position": "CB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    }
+   },
+   "qb": {
+    "home": {
+     "starterName": "Kirk Cousins",
+     "value": -0.059
+    },
+    "away": {
+     "starterName": "Bryce Young",
+     "value": 1.099
+    }
+   },
+   "weather": null,
+   "form": {
+    "home": {
+     "lastTenWins": 7,
+     "lastTenGames": 10,
+     "streak": 1,
+     "restDays": 6
+    },
+    "away": {
+     "lastTenWins": 6,
+     "lastTenGames": 10,
+     "streak": 3,
+     "restDays": 4
+    }
+   },
+   "pythag": {
+    "home": 0.616996777345734,
+    "away": 0.5061185097052123
+   },
+   "terms": [
+    {
+     "kind": "form",
+     "homeLogit": 0.09849999999999999
+    },
+    {
+     "kind": "pythag",
+     "homeLogit": 0.07652099999999999
+    },
+    {
+     "kind": "qb-value",
+     "homeLogit": -0.0579
+    }
+   ],
+   "baseProbability": 0.6129,
+   "brainProbability": 0.6319,
+   "tier": "A",
+   "learn": {
+    "baseLogit": 0.6664,
+    "inputs": {
+     "formWinRate": 0.09999999999999998,
+     "restDay": 2,
+     "pythag": 0.1109,
+     "qbValue": -1.158
+    }
+   },
+   "market": {
+    "homeWinProbability": 0.719,
+    "awayWinProbability": 0.281,
+    "homeAmericanOdds": -297,
+    "awayAmericanOdds": 242,
+    "source": "DraftKings via ESPN",
+    "dkEventId": "34118161"
+   },
+   "anchoredProbability": 0.6984
+  },
+  {
+   "gameId": "401873105",
+   "gameTimeUtc": "2026-12-06T21:25Z",
+   "home": "New England Patriots",
+   "away": "Buffalo Bills",
+   "injuries": {
+    "home": {
+     "burden": 0.998,
+     "qbOut": true,
+     "notable": [
+      {
+       "playerName": "Drake Maye",
+       "position": "QB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Christian Barmore",
+       "position": "DT",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Carlton Davis III",
+       "position": "CB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "A.J. Brown",
+       "position": "WR",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "TreVeyon Henderson",
+       "position": "RB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    },
+    "away": {
+     "burden": 0.9934,
+     "qbOut": true,
+     "notable": [
+      {
+       "playerName": "Sam Franklin Jr.",
+       "position": "S",
+       "status": "il_long",
+       "detail": "News"
+      },
+      {
+       "playerName": "Zane Durant",
+       "position": "DT",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Joshua Palmer",
+       "position": "WR",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Ar'maj Reed-Adams",
+       "position": "G",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Dorian Strong",
+       "position": "CB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    }
+   },
+   "qb": {
+    "home": {
+     "starterName": "Tommy DeVito",
+     "value": -0.358
+    },
+    "away": {
+     "starterName": "Josh Allen",
+     "value": 1.278
+    }
+   },
+   "weather": {
+    "tempF": 39.2,
+    "windMph": 5,
+    "gustMph": 9.2,
+    "precipProbability": 0,
+    "snowfall": false
+   },
+   "form": {
+    "home": {
+     "lastTenWins": 6,
+     "lastTenGames": 10,
+     "streak": 1,
+     "restDays": 6
+    },
+    "away": {
+     "lastTenWins": 9,
+     "lastTenGames": 10,
+     "streak": 7,
+     "restDays": 8
+    }
+   },
+   "pythag": {
+    "home": 0.5093298184522509,
+    "away": 0.721857362732476
+   },
+   "terms": [
+    {
+     "kind": "form",
+     "homeLogit": -0.1155
+    },
+    {
+     "kind": "pythag",
+     "homeLogit": -0.14662499999999998
+    },
+    {
+     "kind": "division",
+     "homeLogit": 0.15101338325939626
+    },
+    {
+     "kind": "qb-value",
+     "homeLogit": -0.0818
+    }
+   ],
+   "baseProbability": 0.3928,
+   "brainProbability": 0.3615,
+   "tier": "A",
+   "learn": {
+    "baseLogit": -0.6318,
+    "inputs": {
+     "formWinRate": -0.30000000000000004,
+     "restDay": -2,
+     "pythag": -0.2125,
+     "divisionDamp": 0.5593088268866527,
+     "qbValue": -1.636
+    }
+   },
+   "market": {
+    "homeWinProbability": 0.2136,
+    "awayWinProbability": 0.7864,
+    "homeAmericanOdds": 350,
+    "awayAmericanOdds": -450,
+    "source": "DraftKings via ESPN",
+    "dkEventId": "34118211"
+   },
+   "anchoredProbability": 0.2461
+  },
+  {
+   "gameId": "401873107",
+   "gameTimeUtc": "2026-12-07T01:20Z",
+   "home": "Pittsburgh Steelers",
+   "away": "Houston Texans",
+   "injuries": {
+    "home": {
+     "burden": 0.9917,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Brandin Echols",
+       "position": "CB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Jack Sawyer",
+       "position": "LB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Cole Burgess",
+       "position": "WR",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Jack Driscoll",
+       "position": "OT",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "DeShon Elliott",
+       "position": "S",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    },
+    "away": {
+     "burden": 0.9974,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Kayshon Boutte",
+       "position": "WR",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Nikko Remigio",
+       "position": "WR",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Jake Hansen",
+       "position": "LB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Danielle Hunter",
+       "position": "DE",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Azeez Al-Shaair",
+       "position": "LB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    }
+   },
+   "qb": {
+    "home": null,
+    "away": {
+     "starterName": "C.J. Stroud",
+     "value": 2.195
+    }
+   },
+   "weather": null,
+   "form": {
+    "home": {
+     "lastTenWins": 6,
+     "lastTenGames": 10,
+     "streak": 1,
+     "restDays": 8
+    },
+    "away": {
+     "lastTenWins": 5,
+     "lastTenGames": 10,
+     "streak": 2,
+     "restDays": 6
+    }
+   },
+   "pythag": {
+    "home": 0.5919185399069916,
+    "away": 0.5886572768887431
+   },
+   "terms": [
+    {
+     "kind": "form",
+     "homeLogit": 0.09849999999999999
+    },
+    {
+     "kind": "pythag",
+     "homeLogit": 0.002277
+    }
+   ],
+   "baseProbability": 0.5531,
+   "brainProbability": 0.5698,
+   "tier": "C",
+   "learn": {
+    "baseLogit": 0.309,
+    "inputs": {
+     "formWinRate": 0.09999999999999998,
+     "restDay": 2,
+     "pythag": 0.0033
+    }
+   },
+   "market": {
+    "homeWinProbability": 0.4553,
+    "awayWinProbability": 0.5447,
+    "homeAmericanOdds": 111,
+    "awayAmericanOdds": -131,
+    "source": "DraftKings via ESPN",
+    "dkEventId": "34118062"
+   },
+   "anchoredProbability": 0.484
+  }
+ ]
+}
