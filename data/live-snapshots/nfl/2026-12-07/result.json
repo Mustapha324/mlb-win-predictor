@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-07",
+ "graded": [
+  {
+   "challengerProbability": 0.707,
+   "challengerCorrect": true,
+   "gameId": "401873108",
+   "matchup": "Dallas Cowboys @ Seattle Seahawks",
+   "capturedAt": "2026-12-08T00:18:17.180Z",
+   "baseProbability": 0.6629,
+   "brainProbability": 0.6418,
+   "homeWon": true,
+   "score": "10-36",
+   "baseCorrect": true,
+   "brainCorrect": true,
+   "marketProbability": 0.6995,
+   "marketCorrect": true,
+   "anchoredProbability": 0.6856,
+   "anchoredCorrect": true
+  }
+ ]
+}
