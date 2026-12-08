@@ -1,0 +1,152 @@
+{
+ "sport": "nfl",
+ "date": "2026-12-07",
+ "capturedAt": "2026-12-08T00:18:17.180Z",
+ "games": [
+  {
+   "gameId": "401873108",
+   "gameTimeUtc": "2026-12-08T01:15Z",
+   "home": "Seattle Seahawks",
+   "away": "Dallas Cowboys",
+   "injuries": {
+    "home": {
+     "burden": 0.9995,
+     "qbOut": true,
+     "notable": [
+      {
+       "playerName": "Anthony Bradford",
+       "position": "G",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Abraham Lucas",
+       "position": "OT",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Chase Lundt",
+       "position": "OT",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Nick Mullens",
+       "position": "QB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Jadarian Price",
+       "position": "RB",
+       "status": "out",
+       "detail": "Out"
+      }
+     ]
+    },
+    "away": {
+     "burden": 0.9986,
+     "qbOut": true,
+     "notable": [
+      {
+       "playerName": "Jake Ferguson",
+       "position": "TE",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Elijah Klein",
+       "position": "G",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Jonathan Mingo",
+       "position": "WR",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "KaVontae Turpin",
+       "position": "WR",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Jaishawn Barham",
+       "position": "LB",
+       "status": "out",
+       "detail": "Out"
+      }
+     ]
+    }
+   },
+   "qb": {
+    "home": {
+     "starterName": "Sam Darnold",
+     "value": 0.557
+    },
+    "away": {
+     "starterName": "Dak Prescott",
+     "value": 1.86
+    }
+   },
+   "weather": null,
+   "form": {
+    "home": {
+     "lastTenWins": 5,
+     "lastTenGames": 10,
+     "streak": -1,
+     "restDays": 7
+    },
+    "away": {
+     "lastTenWins": 4,
+     "lastTenGames": 10,
+     "streak": -1,
+     "restDays": 10
+    }
+   },
+   "pythag": {
+    "home": 0.6206022603741344,
+    "away": 0.5391077893646268
+   },
+   "terms": [
+    {
+     "kind": "form",
+     "homeLogit": -0.1265
+    },
+    {
+     "kind": "pythag",
+     "homeLogit": 0.056235
+    },
+    {
+     "kind": "qb-value",
+     "homeLogit": -0.06515
+    }
+   ],
+   "baseProbability": 0.6629,
+   "brainProbability": 0.6418,
+   "tier": "A",
+   "learn": {
+    "baseLogit": 0.9808,
+    "inputs": {
+     "formWinRate": 0.09999999999999998,
+     "restDay": -3,
+     "pythag": 0.0815,
+     "bye": -1,
+     "qbValue": -1.303
+    }
+   },
+   "market": {
+    "homeWinProbability": 0.6995,
+    "awayWinProbability": 0.3005,
+    "homeAmericanOdds": -267,
+    "awayAmericanOdds": 220,
+    "source": "Draft Kings via ESPN",
+    "dkEventId": "34118020"
+   },
+   "anchoredProbability": 0.6856
+  }
+ ]
+}
