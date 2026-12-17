@@ -1,0 +1,150 @@
+{
+ "sport": "nfl",
+ "date": "2026-12-17",
+ "capturedAt": "2026-12-17T22:39:12.003Z",
+ "games": [
+  {
+   "gameId": "401873124",
+   "gameTimeUtc": "2026-12-18T01:15Z",
+   "home": "Los Angeles Chargers",
+   "away": "San Francisco 49ers",
+   "injuries": {
+    "home": {
+     "burden": 0.9932,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Kimani Vidal",
+       "position": "RB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Daiyan Henley",
+       "position": "LB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Isas Waxter",
+       "position": "CB",
+       "status": "il_long",
+       "detail": "News"
+      },
+      {
+       "playerName": "Alec Ingold",
+       "position": "FB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Derwin James Jr.",
+       "position": "S",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    },
+    "away": {
+     "burden": 0.9967,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Dre Greenlaw",
+       "position": "LB",
+       "status": "il_long",
+       "detail": "News"
+      },
+      {
+       "playerName": "Deommodore Lenoir",
+       "position": "CB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Alfred Collins",
+       "position": "DT",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Andrew Farmer II",
+       "position": "DE",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Darrick Forrest",
+       "position": "S",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    }
+   },
+   "qb": {
+    "home": {
+     "starterName": "Justin Herbert",
+     "value": 1.02
+    },
+    "away": {
+     "starterName": "Brock Purdy",
+     "value": 3.469
+    }
+   },
+   "weather": null,
+   "form": {
+    "home": {
+     "lastTenWins": 2,
+     "lastTenGames": 10,
+     "streak": 1,
+     "restDays": 3
+    },
+    "away": {
+     "lastTenWins": 9,
+     "lastTenGames": 10,
+     "streak": 6,
+     "restDays": 3
+    }
+   },
+   "pythag": {
+    "home": 0.28718603005020266,
+    "away": 0.7340829205872672
+   },
+   "terms": [
+    {
+     "kind": "form",
+     "homeLogit": -0.0595
+    },
+    {
+     "kind": "pythag",
+     "homeLogit": -0.308361
+    },
+    {
+     "kind": "qb-value",
+     "homeLogit": -0.12245
+    }
+   ],
+   "baseProbability": 0.2291,
+   "brainProbability": 0.1893,
+   "tier": "A",
+   "learn": {
+    "baseLogit": -1.7597,
+    "inputs": {
+     "formWinRate": -0.7,
+     "pythag": -0.4469,
+     "qbValue": -2.449
+    }
+   },
+   "market": {
+    "homeWinProbability": 0.1807,
+    "awayWinProbability": 0.8193,
+    "homeAmericanOdds": 432,
+    "awayAmericanOdds": -576,
+    "source": "DraftKings via ESPN",
+    "dkEventId": "34118234"
+   },
+   "anchoredProbability": 0.1828
+  }
+ ]
+}
