@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-17",
+ "graded": [
+  {
+   "challengerProbability": 0.1082,
+   "challengerCorrect": true,
+   "gameId": "401873124",
+   "matchup": "San Francisco 49ers @ Los Angeles Chargers",
+   "capturedAt": "2026-12-17T22:39:12.003Z",
+   "baseProbability": 0.2291,
+   "brainProbability": 0.1893,
+   "homeWon": false,
+   "score": "31-21",
+   "baseCorrect": true,
+   "brainCorrect": true,
+   "marketProbability": 0.1807,
+   "marketCorrect": true,
+   "anchoredProbability": 0.1828,
+   "anchoredCorrect": true
+  }
+ ]
+}

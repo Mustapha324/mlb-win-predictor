@@ -1,7 +1,7 @@
 {
- "games": 183,
- "baseWins": 115,
- "brainWins": 115,
+ "games": 184,
+ "baseWins": 116,
+ "brainWins": 116,
  "days": [
   {
    "date": "2026-09-09",
@@ -422,11 +422,21 @@
    "marketGames": 1,
    "marketWins": 1,
    "anchoredWins": 1
+  },
+  {
+   "date": "2026-12-17",
+   "games": 1,
+   "baseWins": 1,
+   "brainWins": 1,
+   "challengerWins": 1,
+   "marketGames": 1,
+   "marketWins": 1,
+   "anchoredWins": 1
   }
  ],
- "challengerWins": 118,
- "challengerGames": 183,
- "marketWins": 123,
- "marketGames": 183,
- "anchoredWins": 122
+ "challengerWins": 119,
+ "challengerGames": 184,
+ "marketWins": 124,
+ "marketGames": 184,
+ "anchoredWins": 123
 }
