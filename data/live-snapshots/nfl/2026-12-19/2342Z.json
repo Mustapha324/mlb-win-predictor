@@ -1,0 +1,156 @@
+{
+ "sport": "nfl",
+ "date": "2026-12-19",
+ "capturedAt": "2026-12-19T23:42:48.869Z",
+ "games": [
+  {
+   "gameId": "401873126",
+   "gameTimeUtc": "2026-12-20T01:20Z",
+   "home": "Buffalo Bills",
+   "away": "Chicago Bears",
+   "injuries": {
+    "home": {
+     "burden": 0.9949,
+     "qbOut": true,
+     "notable": [
+      {
+       "playerName": "Keleki Latu",
+       "position": "TE",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Sam Franklin Jr.",
+       "position": "S",
+       "status": "il_long",
+       "detail": "News"
+      },
+      {
+       "playerName": "Dee Alford",
+       "position": "CB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Zane Durant",
+       "position": "DT",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Joshua Palmer",
+       "position": "WR",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    },
+    "away": {
+     "burden": 0.9945,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Colston Loveland",
+       "position": "TE",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Cam Lewis",
+       "position": "CB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Clark Phillips III",
+       "position": "CB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Josh Blackwell",
+       "position": "CB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Brittain Brown",
+       "position": "RB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    }
+   },
+   "qb": {
+    "home": {
+     "starterName": "Josh Allen",
+     "value": 0.874
+    },
+    "away": {
+     "starterName": "Caleb Williams",
+     "value": 1.791
+    }
+   },
+   "weather": null,
+   "form": {
+    "home": {
+     "lastTenWins": 8,
+     "lastTenGames": 10,
+     "streak": 1,
+     "restDays": 4
+    },
+    "away": {
+     "lastTenWins": 9,
+     "lastTenGames": 10,
+     "streak": 8,
+     "restDays": 5
+    }
+   },
+   "pythag": {
+    "home": 0.685004532544609,
+    "away": 0.6715567437660348
+   },
+   "terms": [
+    {
+     "kind": "qb",
+     "homeLogit": -0.35
+    },
+    {
+     "kind": "form",
+     "homeLogit": -0.0535
+    },
+    {
+     "kind": "pythag",
+     "homeLogit": 0.009245999999999999
+    },
+    {
+     "kind": "qb-value",
+     "homeLogit": -0.04585
+    }
+   ],
+   "baseProbability": 0.5277,
+   "brainProbability": 0.4674,
+   "tier": "C",
+   "learn": {
+    "baseLogit": 0.1606,
+    "inputs": {
+     "qbOut": -1,
+     "formWinRate": -0.09999999999999998,
+     "restDay": -1,
+     "pythag": 0.0134,
+     "qbValue": -0.917
+    }
+   },
+   "market": {
+    "homeWinProbability": 0.6141,
+    "awayWinProbability": 0.3859,
+    "homeAmericanOdds": -177,
+    "awayAmericanOdds": 149,
+    "source": "Draft Kings via ESPN",
+    "dkEventId": "34118217"
+   },
+   "anchoredProbability": 0.5783
+  }
+ ]
+}
