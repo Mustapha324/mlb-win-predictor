@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-19",
+ "graded": [
+  {
+   "challengerProbability": 0.1486,
+   "challengerCorrect": true,
+   "gameId": "401873125",
+   "matchup": "Seattle Seahawks @ Philadelphia Eagles",
+   "capturedAt": "2026-12-19T20:01:23.307Z",
+   "baseProbability": 0.2763,
+   "brainProbability": 0.2308,
+   "homeWon": false,
+   "score": "25-17",
+   "baseCorrect": true,
+   "brainCorrect": true,
+   "marketProbability": 0.1519,
+   "marketCorrect": true,
+   "anchoredProbability": 0.1693,
+   "anchoredCorrect": true
+  },
+  {
+   "challengerProbability": 0.4528,
+   "challengerCorrect": false,
+   "gameId": "401873126",
+   "matchup": "Chicago Bears @ Buffalo Bills",
+   "capturedAt": "2026-12-19T23:42:48.869Z",
+   "baseProbability": 0.5277,
+   "brainProbability": 0.4674,
+   "homeWon": true,
+   "score": "28-34",
+   "baseCorrect": true,
+   "brainCorrect": false,
+   "marketProbability": 0.6141,
+   "marketCorrect": true,
+   "anchoredProbability": 0.5783,
+   "anchoredCorrect": true
+  }
+ ]
+}
