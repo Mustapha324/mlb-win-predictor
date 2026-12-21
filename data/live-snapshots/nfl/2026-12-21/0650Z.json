@@ -1,0 +1,155 @@
+{
+ "sport": "nfl",
+ "date": "2026-12-21",
+ "capturedAt": "2026-12-21T06:50:52.074Z",
+ "games": [
+  {
+   "gameId": "401873139",
+   "gameTimeUtc": "2026-12-22T01:15Z",
+   "home": "Kansas City Chiefs",
+   "away": "New England Patriots",
+   "injuries": {
+    "home": {
+     "burden": 0.9958,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Jeff Caldwell",
+       "position": "WR",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Ethan Downs",
+       "position": "LB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "John Michael Gyllenborg",
+       "position": "TE",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Jimmy Holiday",
+       "position": "WR",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Jalen Royals",
+       "position": "WR",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    },
+    "away": {
+     "burden": 0.999,
+     "qbOut": true,
+     "notable": [
+      {
+       "playerName": "Caleb Lomu",
+       "position": "OT",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Drake Maye",
+       "position": "QB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "A.J. Brown",
+       "position": "WR",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "TreVeyon Henderson",
+       "position": "RB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Julian Hill",
+       "position": "TE",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    }
+   },
+   "qb": {
+    "home": {
+     "starterName": "Patrick Mahomes",
+     "value": 1.201
+    },
+    "away": {
+     "starterName": "Tommy DeVito",
+     "value": 0.495
+    }
+   },
+   "weather": null,
+   "form": {
+    "home": {
+     "lastTenWins": 6,
+     "lastTenGames": 10,
+     "streak": -1,
+     "restDays": 7
+    },
+    "away": {
+     "lastTenWins": 6,
+     "lastTenGames": 10,
+     "streak": -1,
+     "restDays": 9
+    }
+   },
+   "pythag": {
+    "home": 0.7143594267636312,
+    "away": 0.5102674443254666
+   },
+   "terms": [
+    {
+     "kind": "qb",
+     "homeLogit": 0.35
+    },
+    {
+     "kind": "form",
+     "homeLogit": -0.09
+    },
+    {
+     "kind": "pythag",
+     "homeLogit": 0.14082899999999998
+    },
+    {
+     "kind": "qb-value",
+     "homeLogit": 0.0353
+    }
+   ],
+   "baseProbability": 0.5461,
+   "brainProbability": 0.605,
+   "tier": "B",
+   "learn": {
+    "baseLogit": 0.2681,
+    "inputs": {
+     "qbOut": 1,
+     "restDay": -2,
+     "pythag": 0.2041,
+     "qbValue": 0.706
+    }
+   },
+   "market": {
+    "homeWinProbability": 0.8253,
+    "awayWinProbability": 0.1747,
+    "homeAmericanOdds": -610,
+    "awayAmericanOdds": 450,
+    "source": "DraftKings via ESPN",
+    "dkEventId": "34118257"
+   },
+   "anchoredProbability": 0.7809
+  }
+ ]
+}
