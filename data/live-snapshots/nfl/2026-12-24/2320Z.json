@@ -1,0 +1,151 @@
+{
+ "sport": "nfl",
+ "date": "2026-12-24",
+ "capturedAt": "2026-12-24T23:20:40.831Z",
+ "games": [
+  {
+   "gameId": "401873140",
+   "gameTimeUtc": "2026-12-25T01:15Z",
+   "home": "Philadelphia Eagles",
+   "away": "Houston Texans",
+   "injuries": {
+    "home": {
+     "burden": 0.9958,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Darius Cooper",
+       "position": "WR",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Will Shipley",
+       "position": "RB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Riq Woolen",
+       "position": "CB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Saquon Barkley",
+       "position": "RB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Zack Baun",
+       "position": "LB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    },
+    "away": {
+     "burden": 0.9984,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Ed Ingram",
+       "position": "G",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Marlin Klein",
+       "position": "TE",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Henry To'oTo'o",
+       "position": "LB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Tommy Togiai",
+       "position": "DT",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Azeez Al-Shaair",
+       "position": "LB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    }
+   },
+   "qb": {
+    "home": {
+     "starterName": "Joe Milton III",
+     "value": 0.488
+    },
+    "away": {
+     "starterName": "C.J. Stroud",
+     "value": 0.565
+    }
+   },
+   "weather": null,
+   "form": {
+    "home": {
+     "lastTenWins": 2,
+     "lastTenGames": 10,
+     "streak": -3,
+     "restDays": 4
+    },
+    "away": {
+     "lastTenWins": 5,
+     "lastTenGames": 10,
+     "streak": -3,
+     "restDays": 3
+    }
+   },
+   "pythag": {
+    "home": 0.30974159656550965,
+    "away": 0.5533487155703425
+   },
+   "terms": [
+    {
+     "kind": "form",
+     "homeLogit": 0.019499999999999997
+    },
+    {
+     "kind": "pythag",
+     "homeLogit": -0.16808399999999998
+    },
+    {
+     "kind": "qb-value",
+     "homeLogit": -0.00385
+    }
+   ],
+   "baseProbability": 0.3932,
+   "brainProbability": 0.369,
+   "tier": "A",
+   "learn": {
+    "baseLogit": -0.6289,
+    "inputs": {
+     "formWinRate": -0.3,
+     "restDay": 1,
+     "pythag": -0.2436,
+     "qbValue": -0.077
+    }
+   },
+   "market": {
+    "homeWinProbability": 0.2812,
+    "awayWinProbability": 0.7188,
+    "homeAmericanOdds": 242,
+    "awayAmericanOdds": -296,
+    "source": "DraftKings via ESPN",
+    "dkEventId": "34118084"
+   },
+   "anchoredProbability": 0.302
+  }
+ ]
+}
