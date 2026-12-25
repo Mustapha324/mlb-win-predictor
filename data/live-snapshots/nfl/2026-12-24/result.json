@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-24",
+ "graded": [
+  {
+   "challengerProbability": 0.3175,
+   "challengerCorrect": true,
+   "gameId": "401873140",
+   "matchup": "Houston Texans @ Philadelphia Eagles",
+   "capturedAt": "2026-12-24T23:20:40.831Z",
+   "baseProbability": 0.3932,
+   "brainProbability": 0.369,
+   "homeWon": false,
+   "score": "17-13",
+   "baseCorrect": true,
+   "brainCorrect": true,
+   "marketProbability": 0.2812,
+   "marketCorrect": true,
+   "anchoredProbability": 0.302,
+   "anchoredCorrect": true
+  }
+ ]
+}
