@@ -1,0 +1,56 @@
+{
+ "date": "2026-12-25",
+ "graded": [
+  {
+   "challengerProbability": 0.6786,
+   "challengerCorrect": true,
+   "gameId": "401873141",
+   "matchup": "Green Bay Packers @ Chicago Bears",
+   "capturedAt": "2026-12-25T17:28:55.930Z",
+   "baseProbability": 0.6448,
+   "brainProbability": 0.6328,
+   "homeWon": true,
+   "score": "19-21",
+   "baseCorrect": true,
+   "brainCorrect": true,
+   "marketProbability": 0.6216,
+   "marketCorrect": true,
+   "anchoredProbability": 0.6244,
+   "anchoredCorrect": true
+  },
+  {
+   "challengerProbability": 0.481,
+   "challengerCorrect": true,
+   "gameId": "401873142",
+   "matchup": "Buffalo Bills @ Denver Broncos",
+   "capturedAt": "2026-12-25T17:28:55.930Z",
+   "baseProbability": 0.4426,
+   "brainProbability": 0.4864,
+   "homeWon": false,
+   "score": "24-20",
+   "baseCorrect": true,
+   "brainCorrect": true,
+   "marketProbability": 0.3968,
+   "marketCorrect": true,
+   "anchoredProbability": 0.4188,
+   "anchoredCorrect": true
+  },
+  {
+   "challengerProbability": 0.6454,
+   "challengerCorrect": true,
+   "gameId": "401873143",
+   "matchup": "Los Angeles Rams @ Seattle Seahawks",
+   "capturedAt": "2026-12-25T23:16:37.268Z",
+   "baseProbability": 0.5852,
+   "brainProbability": 0.6043,
+   "homeWon": true,
+   "score": "13-20",
+   "baseCorrect": true,
+   "brainCorrect": true,
+   "marketProbability": 0.6415,
+   "marketCorrect": true,
+   "anchoredProbability": 0.6323,
+   "anchoredCorrect": true
+  }
+ ]
+}
