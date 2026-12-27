@@ -1,0 +1,39 @@
+{
+ "date": "2026-12-26",
+ "graded": [
+  {
+   "challengerProbability": 0.8099,
+   "challengerCorrect": false,
+   "gameId": "401873147",
+   "matchup": "Washington Commanders @ Minnesota Vikings",
+   "capturedAt": "2026-12-26T20:37:52.672Z",
+   "baseProbability": 0.6809,
+   "brainProbability": 0.731,
+   "homeWon": false,
+   "score": "17-10",
+   "baseCorrect": false,
+   "brainCorrect": false,
+   "marketProbability": 0.7353,
+   "marketCorrect": false,
+   "anchoredProbability": 0.7342,
+   "anchoredCorrect": false
+  },
+  {
+   "challengerProbability": 0.2638,
+   "challengerCorrect": true,
+   "gameId": "401873145",
+   "matchup": "Cincinnati Bengals @ Indianapolis Colts",
+   "capturedAt": "2026-12-26T20:37:52.672Z",
+   "baseProbability": 0.3771,
+   "brainProbability": 0.3223,
+   "homeWon": false,
+   "score": "41-23",
+   "baseCorrect": true,
+   "brainCorrect": true,
+   "marketProbability": 0.2072,
+   "marketCorrect": true,
+   "anchoredProbability": 0.2329,
+   "anchoredCorrect": true
+  }
+ ]
+}
