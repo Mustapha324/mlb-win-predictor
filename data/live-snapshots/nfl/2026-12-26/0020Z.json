@@ -1,0 +1,151 @@
+{
+ "sport": "nfl",
+ "date": "2026-12-26",
+ "capturedAt": "2026-12-27T00:20:46.886Z",
+ "games": [
+  {
+   "gameId": "401873147",
+   "gameTimeUtc": "2026-12-27T01:00Z",
+   "home": "Minnesota Vikings",
+   "away": "Washington Commanders",
+   "injuries": {
+    "home": {
+     "burden": 0.9997,
+     "qbOut": true,
+     "notable": [
+      {
+       "playerName": "Max Brosmer",
+       "position": "QB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Jeshaun Jones",
+       "position": "WR",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Carson Wentz",
+       "position": "QB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Kenny Dyson Jr.",
+       "position": "LB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "James Pierre",
+       "position": "CB",
+       "status": "out",
+       "detail": "Out"
+      }
+     ]
+    },
+    "away": {
+     "burden": 0.9995,
+     "qbOut": true,
+     "notable": [
+      {
+       "playerName": "Treylon Burks",
+       "position": "WR",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Robert Henry Jr.",
+       "position": "RB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Athan Kaliakmanis",
+       "position": "QB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Esa Pole",
+       "position": "OT",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Tanoa Togiai",
+       "position": "G",
+       "status": "out",
+       "detail": "Out"
+      }
+     ]
+    }
+   },
+   "qb": {
+    "home": {
+     "starterName": "Kirk Cousins",
+     "value": 0.387
+    },
+    "away": {
+     "starterName": "Jayden Daniels",
+     "value": 0.753
+    }
+   },
+   "weather": null,
+   "form": {
+    "home": {
+     "lastTenWins": 6,
+     "lastTenGames": 10,
+     "streak": -1,
+     "restDays": 4
+    },
+    "away": {
+     "lastTenWins": 5,
+     "lastTenGames": 10,
+     "streak": -1,
+     "restDays": 5
+    }
+   },
+   "pythag": {
+    "home": 0.6153631405039656,
+    "away": 0.4627924677111709
+   },
+   "terms": [
+    {
+     "kind": "form",
+     "homeLogit": -0.0365
+    },
+    {
+     "kind": "pythag",
+     "homeLogit": 0.105294
+    },
+    {
+     "kind": "qb-value",
+     "homeLogit": -0.0183
+    }
+   ],
+   "baseProbability": 0.6809,
+   "brainProbability": 0.6885,
+   "tier": "A",
+   "learn": {
+    "baseLogit": 1.0992,
+    "inputs": {
+     "formWinRate": 0.09999999999999998,
+     "restDay": -1,
+     "pythag": 0.1526,
+     "qbValue": -0.366
+    }
+   },
+   "market": {
+    "homeWinProbability": 0.7229,
+    "awayWinProbability": 0.2771,
+    "homeAmericanOdds": -303,
+    "awayAmericanOdds": 247,
+    "source": "DraftKings via ESPN",
+    "dkEventId": "34118166"
+   },
+   "anchoredProbability": 0.7145
+  }
+ ]
+}
