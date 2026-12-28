@@ -1,0 +1,156 @@
+{
+ "sport": "nfl",
+ "date": "2026-12-28",
+ "capturedAt": "2026-12-28T21:20:32.908Z",
+ "games": [
+  {
+   "gameId": "401873155",
+   "gameTimeUtc": "2026-12-29T01:15Z",
+   "home": "Detroit Lions",
+   "away": "New York Giants",
+   "injuries": {
+    "home": {
+     "burden": 0.9996,
+     "qbOut": true,
+     "notable": [
+      {
+       "playerName": "Blake Miller",
+       "position": "OT",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Thomas Harper",
+       "position": "S",
+       "status": "il_long",
+       "detail": "Injured Reserve"
+      },
+      {
+       "playerName": "Joe Bachie",
+       "position": "LB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Ben Bartch",
+       "position": "G",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Jack Campbell",
+       "position": "LB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    },
+    "away": {
+     "burden": 0.9961,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Darnell Mooney",
+       "position": "WR",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Jon Runyan",
+       "position": "G",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Paulson Adebo",
+       "position": "CB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Deonte Banks",
+       "position": "CB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Calvin Austin III",
+       "position": "WR",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    }
+   },
+   "qb": {
+    "home": {
+     "starterName": "Jared Goff",
+     "value": 1.941
+    },
+    "away": {
+     "starterName": "J.J. McCarthy",
+     "value": 1.142
+    }
+   },
+   "weather": null,
+   "form": {
+    "home": {
+     "lastTenWins": 9,
+     "lastTenGames": 10,
+     "streak": 3,
+     "restDays": 6
+    },
+    "away": {
+     "lastTenWins": 5,
+     "lastTenGames": 10,
+     "streak": 1,
+     "restDays": 7
+    }
+   },
+   "pythag": {
+    "home": 0.6323207134362264,
+    "away": 0.4741777752331681
+   },
+   "terms": [
+    {
+     "kind": "qb",
+     "homeLogit": -0.35
+    },
+    {
+     "kind": "form",
+     "homeLogit": -0.010999999999999996
+    },
+    {
+     "kind": "pythag",
+     "homeLogit": 0.10908899999999999
+    },
+    {
+     "kind": "qb-value",
+     "homeLogit": 0.039950000000000006
+    }
+   ],
+   "baseProbability": 0.6483,
+   "brainProbability": 0.6142,
+   "tier": "B",
+   "learn": {
+    "baseLogit": 0.8866,
+    "inputs": {
+     "qbOut": -1,
+     "formWinRate": 0.4,
+     "restDay": -1,
+     "pythag": 0.1581,
+     "qbValue": 0.799
+    }
+   },
+   "market": {
+    "homeWinProbability": 0.7353,
+    "awayWinProbability": 0.2647,
+    "homeAmericanOdds": -326,
+    "awayAmericanOdds": 263,
+    "source": "DraftKings via ESPN",
+    "dkEventId": "34118216"
+   },
+   "anchoredProbability": 0.7073
+  }
+ ]
+}
