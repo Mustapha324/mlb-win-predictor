@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-28",
+ "graded": [
+  {
+   "challengerProbability": 0.6651,
+   "challengerCorrect": true,
+   "gameId": "401873155",
+   "matchup": "New York Giants @ Detroit Lions",
+   "capturedAt": "2026-12-28T21:20:32.908Z",
+   "baseProbability": 0.6483,
+   "brainProbability": 0.6142,
+   "homeWon": true,
+   "score": "10-17",
+   "baseCorrect": true,
+   "brainCorrect": true,
+   "marketProbability": 0.7353,
+   "marketCorrect": true,
+   "anchoredProbability": 0.7073,
+   "anchoredCorrect": true
+  }
+ ]
+}
