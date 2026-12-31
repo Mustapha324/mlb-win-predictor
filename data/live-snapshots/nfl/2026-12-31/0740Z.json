@@ -1,0 +1,161 @@
+{
+ "sport": "nfl",
+ "date": "2026-12-31",
+ "capturedAt": "2026-12-31T07:40:16.904Z",
+ "games": [
+  {
+   "gameId": "401873156",
+   "gameTimeUtc": "2027-01-01T01:15Z",
+   "home": "Cincinnati Bengals",
+   "away": "Baltimore Ravens",
+   "injuries": {
+    "home": {
+     "burden": 0.9929,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Dalton Risner",
+       "position": "G",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Swayze Bozeman",
+       "position": "LB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Dax Hill",
+       "position": "CB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Cedric Johnson",
+       "position": "DE",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Shemar Stewart",
+       "position": "DE",
+       "status": "out",
+       "detail": "Out"
+      }
+     ]
+    },
+    "away": {
+     "burden": 0.9987,
+     "qbOut": true,
+     "notable": [
+      {
+       "playerName": "Rashod Bateman",
+       "position": "WR",
+       "status": "il_long",
+       "detail": "News"
+      },
+      {
+       "playerName": "Ronnie Stanley",
+       "position": "OT",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Chidobe Awuzie",
+       "position": "CB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Kyle Hamilton",
+       "position": "S",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Marlon Humphrey",
+       "position": "CB",
+       "status": "out",
+       "detail": "Out"
+      }
+     ]
+    }
+   },
+   "qb": {
+    "home": {
+     "starterName": "Joe Burrow",
+     "value": 1.382
+    },
+    "away": {
+     "starterName": "Jacoby Brissett",
+     "value": 1.245
+    }
+   },
+   "weather": null,
+   "form": {
+    "home": {
+     "lastTenWins": 7,
+     "lastTenGames": 10,
+     "streak": 1,
+     "restDays": 4
+    },
+    "away": {
+     "lastTenWins": 1,
+     "lastTenGames": 10,
+     "streak": 1,
+     "restDays": 3
+    }
+   },
+   "pythag": {
+    "home": 0.6216295843920144,
+    "away": 0.4133734815955822
+   },
+   "terms": [
+    {
+     "kind": "qb",
+     "homeLogit": 0.35
+    },
+    {
+     "kind": "form",
+     "homeLogit": 0.096
+    },
+    {
+     "kind": "pythag",
+     "homeLogit": 0.143727
+    },
+    {
+     "kind": "division",
+     "homeLogit": -0.1935200010530854
+    },
+    {
+     "kind": "qb-value",
+     "homeLogit": 0.006850000000000001
+    }
+   ],
+   "baseProbability": 0.6505,
+   "brainProbability": 0.7033,
+   "tier": "A",
+   "learn": {
+    "baseLogit": 0.9009,
+    "inputs": {
+     "qbOut": 1,
+     "formWinRate": 0.6,
+     "restDay": 1,
+     "pythag": 0.2083,
+     "divisionDamp": -0.716740744641057,
+     "qbValue": 0.137
+    }
+   },
+   "market": {
+    "homeWinProbability": 0.8203,
+    "awayWinProbability": 0.1797,
+    "homeAmericanOdds": -581,
+    "awayAmericanOdds": 435,
+    "source": "DraftKings via ESPN",
+    "dkEventId": "34118117"
+   },
+   "anchoredProbability": 0.7949
+  }
+ ]
+}
