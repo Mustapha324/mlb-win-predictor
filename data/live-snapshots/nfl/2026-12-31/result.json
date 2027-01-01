@@ -1,0 +1,22 @@
+{
+ "date": "2026-12-31",
+ "graded": [
+  {
+   "challengerProbability": 0.767,
+   "challengerCorrect": true,
+   "gameId": "401873156",
+   "matchup": "Baltimore Ravens @ Cincinnati Bengals",
+   "capturedAt": "2026-12-31T23:58:28.861Z",
+   "baseProbability": 0.6505,
+   "brainProbability": 0.7033,
+   "homeWon": true,
+   "score": "30-37",
+   "baseCorrect": true,
+   "brainCorrect": true,
+   "marketProbability": 0.8256,
+   "marketCorrect": true,
+   "anchoredProbability": 0.7993,
+   "anchoredCorrect": true
+  }
+ ]
+}
