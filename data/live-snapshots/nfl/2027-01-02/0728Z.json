@@ -1,0 +1,305 @@
+{
+ "sport": "nfl",
+ "date": "2027-01-02",
+ "capturedAt": "2027-01-02T07:28:51.817Z",
+ "games": [
+  {
+   "gameId": "401873160",
+   "gameTimeUtc": "2027-01-02T21:30Z",
+   "home": "Jacksonville Jaguars",
+   "away": "Washington Commanders",
+   "injuries": {
+    "home": {
+     "burden": 0.9986,
+     "qbOut": true,
+     "notable": [
+      {
+       "playerName": "Wyatt Milum",
+       "position": "G",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Brian Thomas Jr.",
+       "position": "WR",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Jared Bartlett",
+       "position": "LB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Matt Dickerson",
+       "position": "DE",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Garrett DiGiorgio",
+       "position": "OT",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    },
+    "away": {
+     "burden": 0.9983,
+     "qbOut": true,
+     "notable": [
+      {
+       "playerName": "Treylon Burks",
+       "position": "WR",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Percy Butler",
+       "position": "S",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Quan Martin",
+       "position": "S",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Dyami Brown",
+       "position": "WR",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Leo Chenal",
+       "position": "LB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    }
+   },
+   "qb": {
+    "home": {
+     "starterName": "Trevor Lawrence",
+     "value": 0.705
+    },
+    "away": {
+     "starterName": "Jayden Daniels",
+     "value": 1.344
+    }
+   },
+   "weather": {
+    "tempF": 61.1,
+    "windMph": 4.4,
+    "gustMph": 5.1,
+    "precipProbability": 0,
+    "snowfall": false
+   },
+   "form": {
+    "home": {
+     "lastTenWins": 7,
+     "lastTenGames": 10,
+     "streak": 3,
+     "restDays": 4
+    },
+    "away": {
+     "lastTenWins": 6,
+     "lastTenGames": 10,
+     "streak": 1,
+     "restDays": 5
+    }
+   },
+   "pythag": {
+    "home": 0.7472023502669448,
+    "away": 0.4767784451049135
+   },
+   "terms": [
+    {
+     "kind": "form",
+     "homeLogit": -0.0365
+    },
+    {
+     "kind": "pythag",
+     "homeLogit": 0.18657599999999996
+    },
+    {
+     "kind": "qb-value",
+     "homeLogit": -0.03195
+    }
+   ],
+   "baseProbability": 0.7061,
+   "brainProbability": 0.7227,
+   "tier": "A",
+   "learn": {
+    "baseLogit": 1.2706,
+    "inputs": {
+     "formWinRate": 0.09999999999999998,
+     "restDay": -1,
+     "pythag": 0.2704,
+     "qbValue": -0.639
+    }
+   },
+   "market": {
+    "homeWinProbability": 0.7276,
+    "awayWinProbability": 0.2724,
+    "homeAmericanOdds": -311,
+    "awayAmericanOdds": 253,
+    "source": "DraftKings via ESPN",
+    "dkEventId": "34118256"
+   },
+   "anchoredProbability": 0.7264
+  },
+  {
+   "gameId": "401873158",
+   "gameTimeUtc": "2027-01-03T01:00Z",
+   "home": "Los Angeles Chargers",
+   "away": "Kansas City Chiefs",
+   "injuries": {
+    "home": {
+     "burden": 0.9864,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Daiyan Henley",
+       "position": "LB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Isas Waxter",
+       "position": "CB",
+       "status": "il_long",
+       "detail": "News"
+      },
+      {
+       "playerName": "Alec Ingold",
+       "position": "FB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Trey Lance",
+       "position": "QB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      },
+      {
+       "playerName": "Deane Leonard",
+       "position": "CB",
+       "status": "day_to_day",
+       "detail": "Day-To-Day"
+      }
+     ]
+    },
+    "away": {
+     "burden": 0.999,
+     "qbOut": false,
+     "notable": [
+      {
+       "playerName": "Xavier Worthy",
+       "position": "WR",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Felix Anudike-Uzomah",
+       "position": "DE",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Jadon Canady",
+       "position": "CB",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Bryson Eason",
+       "position": "DT",
+       "status": "out",
+       "detail": "Out"
+      },
+      {
+       "playerName": "Harrison Butker",
+       "position": "PK",
+       "status": "out",
+       "detail": "Out"
+      }
+     ]
+    }
+   },
+   "qb": {
+    "home": {
+     "starterName": "Justin Herbert",
+     "value": 1.181
+    },
+    "away": {
+     "starterName": "Patrick Mahomes",
+     "value": 0.787
+    }
+   },
+   "weather": null,
+   "form": {
+    "home": {
+     "lastTenWins": 3,
+     "lastTenGames": 10,
+     "streak": 1,
+     "restDays": 5
+    },
+    "away": {
+     "lastTenWins": 5,
+     "lastTenGames": 10,
+     "streak": 1,
+     "restDays": 5
+    }
+   },
+   "pythag": {
+    "home": 0.30223992423907187,
+    "away": 0.7047534071404884
+   },
+   "terms": [
+    {
+     "kind": "form",
+     "homeLogit": -0.017
+    },
+    {
+     "kind": "pythag",
+     "homeLogit": -0.277725
+    },
+    {
+     "kind": "division",
+     "homeLogit": 0.20957781661819397
+    },
+    {
+     "kind": "qb-value",
+     "homeLogit": 0.019700000000000002
+    }
+   ],
+   "baseProbability": 0.3286,
+   "brainProbability": 0.3188,
+   "tier": "A",
+   "learn": {
+    "baseLogit": -1.0358,
+    "inputs": {
+     "formWinRate": -0.2,
+     "pythag": -0.4025,
+     "divisionDamp": 0.7762141356229406,
+     "qbValue": 0.394
+    }
+   },
+   "market": {
+    "homeWinProbability": 0.2415,
+    "awayWinProbability": 0.7585,
+    "homeAmericanOdds": 298,
+    "awayAmericanOdds": -374,
+    "source": "DraftKings via ESPN",
+    "dkEventId": "34118150"
+   },
+   "anchoredProbability": 0.2596
+  }
+ ]
+}
